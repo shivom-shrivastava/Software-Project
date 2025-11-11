@@ -1,0 +1,7 @@
+{
+  "idle_seconds": 1000,
+  "cpu_threshold": 80,
+  "ram_threshold": 80,
+  "whitelist": [],
+  "sample_history": 120
+}

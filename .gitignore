@@ -1,0 +1,90 @@
+# ============================
+# Python-related ignores
+# ============================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# PyInstaller (when you package your app)
+# Usually created with "pyinstaller --onefile main.py"
+# and produces .spec files and dist folders
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook checkpoints (if used)
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# OS-specific files
+# (macOS / Windows)
+.DS_Store
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ============================
+# Project-specific ignores
+# ============================
+
+# Tkinter window snapshots or exports
+sleep_snapshot.png
+exported_graphs/
+screenshots/
+
+# ============================
+# Miscellaneous
+# ============================
+
+# Environment variable files
+*.env
+
+# Local Python settings or secrets
+secrets.json
+
+# PyCharm / JetBrains cache
+__pypackages__/
+.idea/
